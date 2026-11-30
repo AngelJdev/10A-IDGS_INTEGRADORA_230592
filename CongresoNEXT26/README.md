@@ -22,11 +22,14 @@ Organizar las actividades del congreso y relacionar sus temas con aprendizajes, 
 | Jueves | 26 de noviembre de 2026 | 2 | Modelos de Machine Learning con Scikit-Learn |
 | Viernes | 27 de noviembre de 2026 | 7 | Formación, IA, desarrollo de software y ecosistemas digitales |
 
-Cada actividad presenta su título, horario, ponente, ubicación y notas organizadas en tres apartados.
+Cada actividad presenta su título, horario, ponente, ubicación y notas organizadas en seis apartados.
 
 - **Lo que aprendí** recoge las ideas centrales del tema.
 - **Cómo lo aplicaría** conecta el tema con proyectos y formación profesional.
 - **Mi reflexión** registra una valoración personal y posibles preguntas.
+- **Conclusiones** sintetiza la idea que deja el tema.
+- **Mi interés** identifica el aspecto que deseo explorar.
+- **Reto personal** propone una acción concreta para ponerlo en práctica.
 
 El cierre del recorrido incluye un compromiso personal editable.
 
@@ -36,7 +39,8 @@ El cierre del recorrido incluye un compromiso personal editable.
 - Acceso directo por día y directorio de las 24 actividades.
 - Barra de progreso con acceso a cada pantalla.
 - Reproducción automática con intervalos de diez segundos y control de pausa.
-- Fondo animado y transiciones que respetan la preferencia de movimiento reducido.
+- Fondo animado, partículas de luz, entradas escalonadas y movimiento suave en las fotografías.
+- Animaciones que respetan la preferencia de movimiento reducido.
 - Fotografías de ponentes en marcos grandes del mismo tamaño dentro de cada diseño adaptable.
 - Notas y compromiso editables con guardado en el navegador.
 - Descarga de notas en Markdown.
