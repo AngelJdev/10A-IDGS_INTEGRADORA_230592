@@ -17,3 +17,10 @@
 - Practica 02: https://angeljdev.github.io/10A-IDGS_INTEGRADORA_230592/practica02/artifacts/mobile-architecture.html
 - Practica 03: https://angeljdev.github.io/10A-IDGS_INTEGRADORA_230592/practica03/modelo-canvas.html
 - Practica 06: https://angeljdev.github.io/10A-IDGS_INTEGRADORA_230592/practica06/secuencia-pantallas.html
+
+## Congreso NEXT UTXJ 2026
+
+Bitácora de Angel de Jesus Baños Tellez, matrícula 230592, con un recorrido horizontal por las 24 actividades del itinerario, fotografías de los ponentes, notas editables y compromiso personal.
+
+- [Abrir el recorrido en GitHub Pages](https://angeljdev.github.io/10A-IDGS_INTEGRADORA_230592/CongresoNEXT26/)
+- [Consultar la documentación del congreso](CongresoNEXT26/README.md)
